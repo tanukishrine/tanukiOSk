@@ -1,0 +1,8 @@
+megs: 16
+romimage: file=/opt/homebrew/Cellar/bochs/3.0/share/bochs/BIOS-bochs-latest
+floppya: 1_44="floppy.img", status=inserted
+boot: a
+log: bochs.log
+panic: action=ask
+error: action=report
+info: action=report
